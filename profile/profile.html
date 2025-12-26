@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الملف الشخصي</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="profile-header">
+    <div class="image-wrapper">
+      <img src="../images/profile.jpg" id="profileImage" alt="Profile">
+      <input type="file" id="imageInput" accept="image/*" hidden>
+      <button id="changeImageBtn">تغيير الصورة</button>
+    </div>
+
+    <h2 id="userName"></h2>
+  </header>
+
+
+  <!-- ===== رفع التصميم والنشر ===== -->
+  <section class="actions">
+    <input type="file" id="designInput" accept="image/*">
+    <button id="publishBtn">نشر التصميم</button>
+  </section>
+
+  <!-- ===== عرض المنشورات ===== -->
+  <section id="postsContainer" class="designs">
+    <!-- البوستات هتظهر هنا ديناميكياً -->
+  </section>
+
+  <script src="profile.js"></script>
+</body>
+</html>
+
+
+
+
